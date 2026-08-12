@@ -1,3 +1,5 @@
+
+
 # RAG from Zero to Hero 项目指南
 
 ## 项目概述
@@ -67,4 +69,4 @@ cd RAG-skill/build-rag-from-scratch
 pip install -r requirements.txt
 ```
 ### 设置API-KEY
-在.env文件中设置填写你的openai-api-key，设置好之后即可运行各个notebook
+在 `.env` 文件中配置 `OPENAI_API_KEY`，配置完成后即可运行各个 notebook。
